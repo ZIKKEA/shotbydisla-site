@@ -330,8 +330,8 @@
     .tTitle{margin:0; font-size:15px; font-weight:740;}
     .tTag{margin:0; font-size:13px; color:rgba(255,255,255,.74);}
     .featured{
-      grid-column: span 12;
-      min-height: clamp(460px, 62vh, 640px);
+      grid-column: span 6;
+      min-height: clamp(340px, 38vw, 440px);
     }
     .featured .overlay{
       background: linear-gradient(to top, rgba(0,0,0,.92), rgba(0,0,0,.15) 58%);
@@ -476,7 +476,7 @@
 
     @media (max-width:950px){
       .tile,.featured{grid-column: span 12}
-      .featured{min-height: clamp(360px, 52vh, 460px)}
+      .featured{min-height: clamp(240px, 56vw, 460px)}
     }
   </style>
 </head>
@@ -555,7 +555,7 @@
     <div class="head reveal">
       <div>
         <p class="kicker">Featured Projects</p>
-        <p class="desc">The three signature projects that define my current body of work.</p>
+        <p class="desc">Selected projects from my body of work across film, photography, and documentary.</p>
       </div>
     </div>
 
@@ -566,6 +566,16 @@
         <div class="meta">
           <p class="tTitle">Burnout</p>
           <p class="tTag">Narrative Short Film</p>
+          <span class="tCta">View Project <span class="arrow">→</span></span>
+        </div>
+      </a>
+
+      <a class="tile featured reveal" style="--d:60ms" href="/work/rituals/">
+        <img src="/assets/thumbs/rituals.webp" alt="Rituals film thumbnail">
+        <div class="overlay"></div>
+        <div class="meta">
+          <p class="tTitle">Rituals</p>
+          <p class="tTag">Horror Short Film</p>
           <span class="tCta">View Project <span class="arrow">→</span></span>
         </div>
       </a>
