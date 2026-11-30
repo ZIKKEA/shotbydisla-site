@@ -6,7 +6,6 @@
   <title>Video — Angel Disla</title>
   <meta name="description" content="Video work by Angel Disla — narrative, documentary, client, and creative pieces." />
   <link rel="icon" href="/favicon.ico" />
-  <script src="/assets/nav.js" defer></script>
 
   <style>
     :root{
@@ -333,7 +332,15 @@
 
 <header class="topbar">
   <div class="topbar-inner">
-    <div id="site-nav"></div>
+    <a class="brand" href="/">Angel Disla</a>
+    <nav aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/work/">Work</a>
+      <a class="active" aria-current="page" href="/video/">Video</a>
+      <a href="/photo/">Photo</a>
+      <a href="/about/">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
   </div>
 </header>
 
@@ -353,6 +360,10 @@
       <p>Short film · Narrative</p>
     </div>
     <a href="/work/burnout/">View Project →</a>
+  </section>
+  <section class="burnout">
+    <div><h2>Rituals</h2><p>Short film · Horror</p></div>
+    <a href="/work/rituals/">View Project →</a>
   </section>
 
   <!-- Filter pills -->
@@ -382,7 +393,7 @@
   //          the static thumbnail — nothing breaks.
   const videos = [
     // 2026
-    // Update the title, roles, and type once confirmed.
+    { id:"nUyK3Sys2vI", title:"Rituals — Director’s Cut (2026)", roles:"Horror Short Film", type:"narrative", thumb:"/assets/thumbs/rituals.webp" },
     { id:"YNjwByx-AX8", title:"You Got It - Ant Blunt", roles:"Cinematographer · Editing Consultant", type:"creative" },
     { id:"RHe9RBlpDz8", title:"Manning School of Business Industry Days", roles:"Director · Cinematographer · Editor", type:"client" },
 
@@ -409,7 +420,7 @@
   const pills = Array.from(document.querySelectorAll(".pill"));
 
   function cardHTML(v){
-    const thumb = `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
+    const thumb = v.thumb || `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`;
     const previewSrc = v.preview || `/assets/previews/${v.id}.mp4`;
     const ytUrl = `https://www.youtube.com/watch?v=${v.id}`;
     return `
